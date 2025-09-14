@@ -1,0 +1,31 @@
+.custom_title_input::placeholder {
+    color: rgba(255, 241, 221, 0.4);
+    font-family: Inter_bold;
+    font-size: 20px;
+}
+
+.custom_brief_input::placeholder {
+    color: rgba(210, 210, 210, 0.4);
+    font-family: Inter_italic;
+    font-size: 20px;
+}
+
+.custom_thumbnail_background {
+    background-color: rgba(0, 0, 0, 0.4);
+    background-image: 
+        linear-gradient(45deg, #333 25%, transparent 25%),
+        linear-gradient(-45deg, #333 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #333 75%),
+        linear-gradient(-45deg, transparent 75%, #333 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+.w_md_editor_toolbar button[data-name="preview"],
+.w_md_editor_toolbar button[data-name="edit"],
+.w_md_editor_toolbar button[data-name="both"],
+.w_md_editor_toolbar button[data-name="live"],
+.w_md_editor_toolbar button[data-name="fullscreen"],
+.w_md_editor_toolbar li[class="w-md-editor-toolbar-divider"] {
+  display: none !important;
+}

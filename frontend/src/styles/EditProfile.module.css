@@ -1,0 +1,15 @@
+.BGIMG::before {
+    content: "";
+    inset: 0;
+    background:
+    linear-gradient(to bottom, #1F272BF7, #1F272BF7),
+    url('/images/profile/bg.webp') no-repeat;
+    background-size: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}

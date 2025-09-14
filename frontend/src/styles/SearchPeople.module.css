@@ -1,0 +1,43 @@
+#actor_list{
+    width: 51.125rem;
+    height: fit-content;
+    padding: 1rem 0 1rem 0;
+    border-radius: 0.5rem;
+    border: 1px solid #4b4b4b;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow: hidden;
+}
+
+.actor_element{
+    display: flex;
+    gap: 0.5rem;
+    padding: 0 1rem 0 1rem;
+}
+
+.actor_element:hover{
+    scale: 1.01;
+    cursor: pointer;
+}
+
+.actor_element .pic{
+    width: 4.375rem;
+    height: 4.375rem;
+    background-color: #dddddd;
+    border-radius: 0.6rem;
+    border: 1px solid #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name{
+    font-family: Inter_semi_bold;
+    font-size: 20px;
+}
+
+.role{
+    font-family: Inter_light;
+    font-size: 16px;
+}

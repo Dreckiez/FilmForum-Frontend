@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Hammer;
+    src: url(/font/HammersmithOne-Regular.ttf);
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(/font/Inter/Static/Inter_18pt-Regular.ttf);
+}
+
+@font-face {
+    font-family: Inter_light;
+    src: url(/font/Inter/Static/Inter_18pt-Light.ttf);
+}
+
+@font-face {
+    font-family: Inter_italic;
+    src: url(/font/Inter/static/Inter_18pt-Italic.ttf);
+}
+
+@font-face {
+    font-family: Inter_medium;
+    src: url(/font/Inter/Static/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: Inter_semi_bold;
+    src: url(/font/Inter/Static/Inter_18pt-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: Inter_bold;
+    src: url(/font/Inter/static/Inter_18pt-Bold.ttf);
+}
+
+@font-face {
+    font-family: Inter_extra_bold;
+    src: url(/font/Inter/static/Inter_18pt-ExtraBold.ttf);
+}
+
+@font-face {
+    font-family: Roboto_medium;
+    src: url(/font/Roboto/static/Roboto-Medium.ttf);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.font-hammer{
+    font-family: "Hammer", sans-serif;
+}
+
+.font-inter{
+    font-family: "Inter", "Times New Roman";
+}
+
+.font-inter_light{
+    font-family: "Inter_light", sans-serif;
+}
+
+.font-inter_italic{
+    font-family: "Inter_italic", sans-serif;
+}
+
+.font-inter_medium{
+    font-family: "Inter_medium", sans-serif;
+}
+
+.font-inter_semi_bold{
+    font-family: "Inter_semi_bold", sans-serif;
+}
+
+.font-inter_bold{
+    font-family: "Inter_bold", sans-serif;
+}
+
+.font-inter_extra_bold{
+    font-family: "Inter_extra_bold", sans-serif;
+}
+
+.font-roboto_medium{
+    font-family: "Roboto_medium", sans-serif;
+}
+
+body{
+    background-color: #2b2b2b;
+    color: white;
+    font-family: "Inter", sans-serif;
+    height: 100%;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+.wmde-markdown hr {
+  background-color: currentColor !important;
+  opacity: 0.4;
+  margin: 1em 0;
+}
+
+.wmde-markdown h1, h2, h3, h4, h5, h6 {
+    border-bottom-style: none !important;
+    color: inherit;
+}
+
+.wmde-markdown ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.wmde-markdown ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+
+.wmde-markdown li::marker {
+  color: currentColor !important;
+}
+
+.scroll-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-box::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.scroll-box::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}

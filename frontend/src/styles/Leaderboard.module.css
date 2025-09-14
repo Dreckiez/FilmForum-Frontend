@@ -1,0 +1,29 @@
+.BlogTopWrapper::before{
+    content: "";
+    width: 100vw;
+    height: 45rem;
+    position: absolute;
+    inset: 0;
+    background: 
+    linear-gradient(to bottom, #00000066, #00000066),
+    linear-gradient(to bottom, #3c337699, #3c337699),
+    url(/images/Blurry_colors.webp);
+    background-position: center 60%;
+    background-size: cover;
+    z-index: -1;
+}
+
+.MovieTopWrapper::before{
+    content: "";
+    width: 100vw;
+    height: 45rem;
+    position: absolute;
+    inset: 0;
+    background: 
+    linear-gradient(to bottom, #00000066, #00000066),
+    linear-gradient(to bottom, #76503399, #76503399),
+    url(/images/Blurry_colors.webp);
+    background-position: center 60%;
+    background-size: cover;
+    z-index: -1;
+}
