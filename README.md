@@ -1,4 +1,4 @@
-# 🎬 FilmForum Frontend
+# FilmForum Frontend ![forthebadge](https://forthebadge.com/images/badges/made-with-next-13.svg)
 
 A **film forum website** where users can discover movies, write blogs, share reviews, and connect with a movie-loving community.
 This repository contains the frontend (React/Next.js) of the project. The backend is private, but you can see the functionality via screenshots.
